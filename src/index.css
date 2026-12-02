@@ -7,30 +7,32 @@
 }
 
 :root {
-  --bg-deep: #0c1210;
-  --bg-mid: #15201c;
-  --ink: #e7f2ec;
-  --ink-muted: #8aa397;
-  --accent: #b8f24a;
-  --accent-hover: #c9ff63;
-  --accent-pressed: #9ad632;
-  --danger: #ff6b7a;
-  --operator: #5fd6c0;
-  --operator-hover: #7eecd8;
-  --key: #24332d;
-  --key-hover: #2f4239;
-  --key-pressed: #1a2621;
-  --key-func: #1c2924;
-  --shell: #18241f;
-  --shell-edge: rgba(184, 242, 74, 0.18);
-  --display: #0a100e;
-  --display-ink: #e7f2ec;
-  --display-muted: #6f857a;
-  --panel: rgba(28, 41, 36, 0.92);
-  --shadow: 0 30px 70px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(184, 242, 74, 0.08);
-  --radius: 24px;
-  --font-ui: 'Sora', system-ui, sans-serif;
-  --font-display: 'JetBrains Mono', ui-monospace, monospace;
+  --bg-deep: #9aa8b5;
+  --bg-mid: #c8d2dc;
+  --ink: #1c2430;
+  --ink-muted: #5a6878;
+  --accent: #c45c26;
+  --accent-hover: #d66d35;
+  --accent-pressed: #a84a1a;
+  --danger: #c0392b;
+  --operator: #2a6f7a;
+  --operator-hover: #358a97;
+  --key: #f7f5f1;
+  --key-hover: #ffffff;
+  --key-pressed: #e8e4dc;
+  --key-func: #e4e0d8;
+  --shell: #f3f0ea;
+  --shell-edge: rgba(28, 36, 48, 0.12);
+  --display: #1c2430;
+  --display-ink: #f3f0ea;
+  --display-muted: #8a96a4;
+  --panel: rgba(255, 255, 255, 0.78);
+  --shadow:
+    0 24px 48px rgba(40, 52, 68, 0.22),
+    0 1px 0 rgba(255, 255, 255, 0.65) inset;
+  --radius: 22px;
+  --font-ui: 'Outfit', system-ui, sans-serif;
+  --font-display: 'Space Mono', ui-monospace, monospace;
 }
 
 html,
@@ -43,12 +45,25 @@ body {
   font-family: var(--font-ui);
   color: var(--ink);
   background:
-    radial-gradient(ellipse 55% 45% at 15% 20%, rgba(184, 242, 74, 0.1), transparent 60%),
-    radial-gradient(ellipse 50% 40% at 90% 75%, rgba(95, 214, 192, 0.1), transparent 55%),
-    linear-gradient(155deg, var(--bg-deep) 0%, var(--bg-mid) 55%, #101916 100%);
+    radial-gradient(ellipse 65% 50% at 8% 15%, rgba(196, 92, 38, 0.14), transparent 55%),
+    radial-gradient(ellipse 50% 45% at 92% 88%, rgba(42, 111, 122, 0.12), transparent 50%),
+    linear-gradient(160deg, var(--bg-mid) 0%, var(--bg-deep) 100%);
   background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.28;
+  background-image:
+    linear-gradient(rgba(28, 36, 48, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(28, 36, 48, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(ellipse 75% 65% at 50% 40%, black, transparent);
 }
 
 button {
